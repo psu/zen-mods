@@ -41,14 +41,6 @@ Move the Glance buttons to the left side of the window. Zen has them on the righ
 
 <br>
 
-## Better Workspace Buttons
-
-Re-style and add customization options for the Workspace Buttons.
-
-**Not updated for current Zen.** It was made for a 2025 version, and most of its styling no longer applies because Zen has changed the sidebar. It is not in the Zen store. To try it anyway, install with `psu/zen-mods/tree/main/better-workspace-buttons`
-
-<br>
-
 ---
 
 Pontus Sundén, 2026 - [hi@pontus.cc](mailto:hi@pontus.cc)
