@@ -1,0 +1,28 @@
+[
+  {
+    "label": "Put the Buttons on the Right Side Instead",
+    "defaultValue": false,
+    "property": "psu.glance_buttons.right_side",
+    "type": "checkbox"
+  },
+  {
+    "label": "Use the Colors below",
+    "defaultValue": false,
+    "property": "psu.glance_buttons.custom_colors",
+    "type": "checkbox"
+  },
+  {
+    "label": "Button - Background",
+    "defaultValue": "light-dark(rgb(245, 245, 245), rgb(45, 45, 45))",
+    "placeholder": "light-dark(white, black)",
+    "property": "psu.glance_buttons.background",
+    "type": "string"
+  },
+  {
+    "label": "Button - Icon Color",
+    "defaultValue": "light-dark(rgb(40, 40, 40), rgb(235, 235, 235))",
+    "placeholder": "light-dark(black, white)",
+    "property": "psu.glance_buttons.icon_color",
+    "type": "string"
+  }
+]
