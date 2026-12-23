@@ -1,16 +1,41 @@
 /**
-* Zen Mod: Right Side Glance Buttons
-* Move the at a glance buttons to the right side of the window.
+* Zen Mod: Left Side Glance Buttons
+* Move the Glance buttons to the left side of the window, or keep them on the right. Optional button colors.
 * Pontus Sundén <hi@pontus.cc>
 */
 @-moz-document url-prefix("chrome:") {
-  #zen-glance-sidebar-container {
+  :root {
+    /**
+    --psu-glance_buttons-background: light-dark(rgb(245, 245, 245), rgb(45, 45, 45));
+    --psu-glance_buttons-icon_color: light-dark(rgb(40, 40, 40), rgb(235, 235, 235));
+    /**/
+
+    /* helpers, with the defaults for when a preference is left empty */
+    --psu-glance-background: var(--psu-glance_buttons-background, light-dark(rgb(245, 245, 245), rgb(45, 45, 45)));
+    --psu-glance-icon-color: var(--psu-glance_buttons-icon_color, light-dark(rgb(40, 40, 40), rgb(235, 235, 235)));
+  }
+
+  /* position */
+  .zen-glance-sidebar-container {
     left: unset !important;
-    right: 6% !important;
-    top: 60px !important;
-    toolbarbutton {
-      box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.07) !important;
-      border: rgba(180, 180, 180, 0.2) 0.2px solid;
+    right: 100% !important;
+
+    @media -moz-pref("psu.glance_buttons.right_side") {
+      left: 100% !important;
+      right: unset !important;
+    }
+  }
+
+  /* colors, the close button keeps Zen's warning color while it waits for confirmation */
+  @media -moz-pref("psu.glance_buttons.custom_colors") {
+    :root .zen-glance-sidebar-container toolbarbutton:not([waitconfirmation]) {
+      background: var(--psu-glance-background) !important;
+      color: var(--psu-glance-icon-color) !important;
+      fill: var(--psu-glance-icon-color) !important;
+
+      &:hover {
+        background: color-mix(in srgb, var(--psu-glance-background) 88%, var(--psu-glance-icon-color)) !important;
+      }
     }
   }
 }
