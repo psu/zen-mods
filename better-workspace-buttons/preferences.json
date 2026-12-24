@@ -21,7 +21,7 @@
     "type": "string"
   },
   {
-    "label": "Show Idicator below Active Button",
+    "label": "Show Indicator below Active Button",
     "defaultValue": true,
     "property": "psu.better_ws_buttons.show_indicator",
     "type": "checkbox"
